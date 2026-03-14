@@ -1,0 +1,7 @@
+{
+  "name": "Bilal AI web builder",
+  "description": "A highly advanced AI Website Builder SaaS platform that generates full websites from prompts using Gemini AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
